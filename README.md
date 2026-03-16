@@ -1,59 +1,93 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Book Management System (book-ms)
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+## Overview
 
-## About Laravel
+**Book Management System (book-ms)** is a simple CRUD web application built with **Laravel** and **Bootstrap**.
+The system allows users to manage a collection of books by performing the following operations:
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+* Create new book records
+* View book details
+* Update existing book information
+* Delete books from the system
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+This project demonstrates the implementation of **basic CRUD functionality**, database interaction, and simple UI styling.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## Features
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+* Add new books to the database
+* View a list of all books
+* View detailed information about a specific book
+* Edit book information
+* Delete books
+* Pagination support for book listings
+* Vintage-themed user interface styling
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## Database Table Fields
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+The system uses a **books** table with the following fields:
 
-### Premium Partners
+| Field Name     | Type      | Description                         |
+| -------------- | --------- | ----------------------------------- |
+| id             | bigint    | Primary key                         |
+| book_code      | string    | Unique code identifier for the book |
+| title          | string    | Title of the book                   |
+| author         | string    | Author of the book                  |
+| genre          | string    | Genre or category of the book       |
+| published_year | integer   | Year the book was published         |
+| created_at     | timestamp | Record creation timestamp           |
+| updated_at     | timestamp | Last update timestamp               |
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+---
 
-## Contributing
+## CRUD Operations
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+The system implements the following CRUD operations:
 
-## Code of Conduct
+### Create
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Users can add a new book by filling out the **Add New Book** form.
 
-## Security Vulnerabilities
+### Read
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Users can:
 
-## License
+* View a list of all books
+* View detailed information about a specific book
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### Update
+
+Users can modify existing book records through the **Edit Book** page.
+
+### Delete
+
+Users can remove books from the database with a confirmation prompt.
+
+---
+
+## Screenshot
+
+Example of the working CRUD system:
+
+![Book Management System Screenshot](screenshot.png)
+
+*(Replace `screenshot.png` with the actual screenshot file inside your repository.)*
+
+---
+
+## Technologies Used
+
+* Laravel
+* PHP
+* MySQL
+* Bootstrap 5
+* HTML / CSS
+
+---
+
+## Author
+
+Developed as part of a **CRUD application project** demonstrating database operations and Laravel framework fundamentals.
