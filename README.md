@@ -91,3 +91,4 @@ Example of the working CRUD system:
 ## Author
 
 Developed as part of a **CRUD application project** demonstrating database operations and Laravel framework fundamentals.
+    
